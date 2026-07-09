@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Issues</title>
+
+    <link rel="stylesheet"
+          href="css/myissues.css">
+
+</head>
+
+<body onload="loadMyIssues()">
+
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+
+        <h2>SPIRS</h2>
+
+        <a href="dashboard.html">🏠 Dashboard</a>
+
+        <a href="report.html">📝 Report Issue</a>
+
+        <a href="myissues.html" class="active">📋 My Issues</a>
+
+        <a href="#" onclick="logout()">🚪 Logout</a>
+
+    </div>
+
+    <!-- Main -->
+
+    <div class="main">
+
+        <h1>My Reported Issues</h1>
+
+        <div class="top-bar">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Search by title..."
+                onkeyup="searchIssues()">
+
+            <select
+                id="statusFilter"
+                onchange="filterStatus()">
+
+                <option value="">All Status</option>
+
+                <option value="Pending">Pending</option>
+
+                <option value="Assigned">Assigned</option>
+
+                <option value="In Progress">In Progress</option>
+
+                <option value="Resolved">Resolved</option>
+
+                <option value="Rejected">Rejected</option>
+
+            </select>
+
+        </div>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Title</th>
+
+                    <th>Priority</th>
+
+                    <th>Status</th>
+
+                    <th>City</th>
+
+                    <th>Actions</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="issueTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="js/config.js"></script>
+
+    <script src="js/auth.js"></script>
+
+    <script src="js/myissues.js"></script>
+
+</body>
+
+</html>

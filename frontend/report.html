@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Report Issue</title>
+
+    <link rel="stylesheet" href="css/report.css">
+
+</head>
+
+<body onload="loadCategories()">
+
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+
+        <h2>SPIRS</h2>
+
+        <a href="dashboard.html">🏠 Dashboard</a>
+
+        <a href="report.html" class="active">📝 Report Issue</a>
+
+        <a href="myissues.html">📋 My Issues</a>
+
+        <a href="#" onclick="logout()">🚪 Logout</a>
+
+    </div>
+
+    <!-- Main Content -->
+
+    <div class="main">
+
+        <h1>Report New Public Issue</h1>
+
+        <form id="issueForm"
+            enctype="multipart/form-data">
+
+            <div class="row">
+
+                <div class="input-group">
+
+                    <label>Issue Title</label>
+
+                    <input
+                        type="text"
+                        id="title"
+                        required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Category</label>
+
+                    <select id="category">
+
+                        <option value="">
+                            Select Category
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="input-group">
+
+                    <label>Priority</label>
+
+                    <select id="priority">
+
+                        <option>Low</option>
+
+                        <option selected>Medium</option>
+
+                        <option>High</option>
+
+                    </select>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>City</label>
+
+                    <input
+                        type="text"
+                        id="city">
+
+                </div>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Description</label>
+
+                <textarea
+                    id="description"
+                    rows="5"
+                    required></textarea>
+
+            </div>
+
+            <div class="row">
+
+                <div class="input-group">
+
+                    <label>Address</label>
+
+                    <input
+                        type="text"
+                        id="address">
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>State</label>
+
+                    <input
+                        type="text"
+                        id="state">
+
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="input-group">
+
+                    <label>Postal Code</label>
+
+                    <input
+                        type="text"
+                        id="postal_code">
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Latitude</label>
+
+                    <input
+                        type="number"
+                        step="any"
+                        id="latitude">
+
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="input-group">
+
+                    <label>Longitude</label>
+
+                    <input
+                        type="number"
+                        step="any"
+                        id="longitude">
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Upload Image</label>
+
+                    <input
+                        type="file"
+                        id="image"
+                        accept="image/*">
+
+                </div>
+
+            </div>
+
+            <button
+                type="submit">
+
+                Submit Issue
+
+            </button>
+
+        </form>
+
+    </div>
+
+    <script src="js/config.js"></script>
+
+    <script src="js/auth.js"></script>
+
+    <script src="js/report.js"></script>
+
+</body>
+
+</html>

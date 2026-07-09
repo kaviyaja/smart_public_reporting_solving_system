@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet"
+        href="css/admin.css">
+
+</head>
+
+<body onload="loadAdminDashboard()">
+
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+
+        <h2>SPIRS Admin</h2>
+
+        <a href="#" class="active">📊 Dashboard</a>
+
+        <a href="#users">👥 Users</a>
+
+        <a href="#issues">📋 Issues</a>
+
+        <a href="#categories">🗂 Categories</a>
+
+        <a href="#" onclick="logout()">🚪 Logout</a>
+
+    </div>
+
+    <!-- Main -->
+
+    <div class="main">
+
+        <header>
+
+            <h1>Administrator Dashboard</h1>
+
+            <p id="adminName"></p>
+
+        </header>
+
+        <!-- Statistics -->
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Total Users</h3>
+
+                <h1 id="totalUsers">0</h1>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Total Issues</h3>
+
+                <h1 id="totalIssues">0</h1>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Pending</h3>
+
+                <h1 id="pendingIssues">0</h1>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Resolved</h3>
+
+                <h1 id="resolvedIssues">0</h1>
+
+            </div>
+
+        </div>
+
+        <!-- Users -->
+
+        <section id="users">
+
+            <h2>Registered Users</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Name</th>
+
+                        <th>Email</th>
+
+                        <th>Phone</th>
+
+                        <th>Role</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="usersTable">
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <!-- Issues -->
+
+        <section id="issues">
+
+            <h2>Reported Issues</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Title</th>
+
+                        <th>City</th>
+
+                        <th>Priority</th>
+
+                        <th>Status</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="issuesTable">
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <!-- Categories -->
+
+        <section id="categories">
+
+            <h2>Categories</h2>
+
+            <div class="category-form">
+
+                <input
+                    type="text"
+                    id="categoryName"
+                    placeholder="Category Name">
+
+                <input
+                    type="text"
+                    id="categoryDescription"
+                    placeholder="Description">
+
+                <button onclick="addCategory()">
+
+                    Add Category
+
+                </button>
+
+            </div>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Name</th>
+
+                        <th>Description</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="categoryTable">
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </div>
+
+    <script src="js/config.js"></script>
+
+    <script src="js/auth.js"></script>
+
+    <script src="js/admin.js"></script>
+
+</body>
+
+</html>
